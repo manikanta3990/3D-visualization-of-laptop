@@ -1,0 +1,6 @@
+{
+  "name": "Moto Book 60 — 3D Exploded View",
+  "description": "Interactive 3D exploded hardware teardown and subsystem inspector for the Moto Book 60 laptop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
